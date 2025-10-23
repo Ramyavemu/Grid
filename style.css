@@ -1,0 +1,38 @@
+
+.container{
+    
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap:10px;
+   
+    height:80vh;
+    width:120vh;;
+    text-align: center;
+    margin-left: 20vw;
+    margin-top: 10vh;
+
+}
+.header{
+background-color:rgb(2, 196, 2);
+padding: 30px;
+grid-column: 1/3;
+}
+.navbar{
+    background-color: blue;
+padding: 30px;
+grid-row: 2/4;
+}
+.article{
+background-color: cyan;
+padding: 30px;
+}
+.ads{
+background-color: deeppink;
+padding: 30px;
+}
+.footer
+{
+background-color: yellow;
+padding: 30px;
+grid-column: 1/3;
+}
